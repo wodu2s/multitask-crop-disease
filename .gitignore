@@ -1,0 +1,21 @@
+# 학습 산출물
+outputs/*
+!outputs/.gitkeep
+*.pth
+
+# 데이터 (용량 큼)
+data/
+/content/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
